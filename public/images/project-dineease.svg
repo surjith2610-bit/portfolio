@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" fill="none">
+  <rect width="1440" height="900" fill="#060807" />
+
+  <!-- Subtle Forest & Deep Green ambient wash -->
+  <ellipse cx="720" cy="450" rx="640" ry="410" fill="url(#dineGlow)" />
+
+  <!-- Fine architectural grid -->
+  <g stroke="#D4AF37" stroke-opacity="0.08" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="900" />
+    <line x1="480" y1="0" x2="480" y2="900" />
+    <line x1="960" y1="0" x2="960" y2="900" />
+    <line x1="1320" y1="0" x2="1320" y2="900" />
+    <line x1="0" y1="150" x2="1440" y2="150" />
+    <line x1="0" y1="750" x2="1440" y2="750" />
+  </g>
+
+  <!-- Outer Luxury Frame -->
+  <rect x="64" y="64" width="1312" height="772" stroke="#D4AF37" stroke-opacity="0.28" stroke-width="1" />
+  <rect x="82" y="82" width="1276" height="736" fill="#09271D" fill-opacity="0.48" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+  <!-- Brand Monogram & Header -->
+  <text x="128" y="140" fill="#D4AF37" font-family="monospace" font-size="14" letter-spacing="5">
+    PROJECT 01 / UI/UX CONCEPT ARCHITECTURE
+  </text>
+  <text x="1312" y="140" text-anchor="end" fill="#A0A0A0" font-family="monospace" font-size="13" letter-spacing="4">
+    FIGMA SCREENSHOT SLOT
+  </text>
+
+  <!-- Wireframe Mobile Slot 1: Discovery -->
+  <rect x="148" y="210" width="276" height="516" rx="28" fill="#09271D" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.2" />
+  <rect x="170" y="242" width="232" height="142" rx="12" fill="#123B2A" stroke="#D4AF37" stroke-opacity="0.25" />
+  <text x="286" y="316" text-anchor="middle" fill="#D4AF37" font-family="serif" font-style="italic" font-size="22">
+    DINEEASE
+  </text>
+  <text x="286" y="342" text-anchor="middle" fill="#F5F5F3" fill-opacity="0.7" font-family="monospace" font-size="10" letter-spacing="2">
+    DISCOVERY &amp; MENUS
+  </text>
+  <rect x="170" y="406" width="232" height="74" rx="8" fill="#061912" stroke="#FFFFFF" stroke-opacity="0.1" />
+  <rect x="170" y="496" width="232" height="74" rx="8" fill="#061912" stroke="#FFFFFF" stroke-opacity="0.1" />
+  <rect x="170" y="586" width="232" height="74" rx="8" fill="#061912" stroke="#FFFFFF" stroke-opacity="0.1" />
+  <text x="286" y="698" text-anchor="middle" fill="#A0A0A0" font-family="monospace" font-size="11" letter-spacing="2">
+    01 / DISCOVERY
+  </text>
+
+  <!-- Wireframe Mobile Slot 2 (Center Elevated): Table Selection -->
+  <rect x="466" y="180" width="312" height="568" rx="32" fill="#123B2A" stroke="#D4AF37" stroke-opacity="0.72" stroke-width="1.5" />
+  <text x="622" y="232" text-anchor="middle" fill="#D4AF37" font-family="monospace" font-size="11" letter-spacing="3">
+    TABLE SELECTION FLOORPLAN
+  </text>
+  <!-- Abstract architectural table nodes -->
+  <rect x="506" y="266" width="96" height="96" rx="12" fill="#09271D" stroke="#D4AF37" stroke-opacity="0.55" />
+  <circle cx="554" cy="314" r="20" stroke="#D4AF37" stroke-width="1.4" />
+  <rect x="642" y="266" width="96" height="96" rx="12" fill="#09271D" stroke="#FFFFFF" stroke-opacity="0.18" />
+  <circle cx="690" cy="314" r="20" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1.2" />
+  <rect x="506" y="388" width="96" height="96" rx="12" fill="#09271D" stroke="#FFFFFF" stroke-opacity="0.18" />
+  <rect x="642" y="388" width="96" height="96" rx="12" fill="#D4AF37" fill-opacity="0.14" stroke="#D4AF37" stroke-width="1.4" />
+  <circle cx="690" cy="436" r="20" fill="#D4AF37" fill-opacity="0.22" stroke="#D4AF37" stroke-width="1.5" />
+  <rect x="506" y="518" width="232" height="44" rx="8" fill="#09271D" stroke="#FFFFFF" stroke-opacity="0.14" />
+  <rect x="506" y="582" width="232" height="48" rx="24" fill="#D4AF37" fill-opacity="0.9" />
+  <text x="622" y="611" text-anchor="middle" fill="#09271D" font-family="monospace" font-weight="700" font-size="12" letter-spacing="2">
+    RESERVE TABLE
+  </text>
+  <text x="622" y="714" text-anchor="middle" fill="#F5F5F3" font-family="monospace" font-size="11" letter-spacing="2">
+    02 / AVAILABILITY &amp; BOOKING
+  </text>
+
+  <!-- Wireframe Slot 3: Admin Dashboard & Confirmation -->
+  <rect x="824" y="210" width="468" height="240" rx="14" fill="#09271D" stroke="#D4AF37" stroke-opacity="0.35" />
+  <text x="854" y="250" fill="#D4AF37" font-family="monospace" font-size="12" letter-spacing="3">
+    RESTAURANT ADMIN DASHBOARD
+  </text>
+  <rect x="854" y="276" width="124" height="72" rx="6" fill="#123B2A" stroke="#FFFFFF" stroke-opacity="0.1" />
+  <rect x="996" y="276" width="124" height="72" rx="6" fill="#123B2A" stroke="#FFFFFF" stroke-opacity="0.1" />
+  <rect x="1138" y="276" width="124" height="72" rx="6" fill="#123B2A" stroke="#FFFFFF" stroke-opacity="0.1" />
+  <rect x="854" y="366" width="408" height="56" rx="6" fill="#061912" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+  <!-- Design System Swatch Card -->
+  <rect x="824" y="478" width="468" height="248" rx="14" fill="#071B14" stroke="#FFFFFF" stroke-opacity="0.12" />
+  <text x="854" y="518" fill="#F5F5F3" font-family="monospace" font-size="12" letter-spacing="3">
+    DESIGN SYSTEM TOKENS
+  </text>
+  <rect x="854" y="546" width="120" height="84" rx="6" fill="#123B2A" stroke="#FFFFFF" stroke-opacity="0.2" />
+  <text x="854" y="654" fill="#A0A0A0" font-family="monospace" font-size="11">#123B2A</text>
+  <rect x="996" y="546" width="120" height="84" rx="6" fill="#09271D" stroke="#FFFFFF" stroke-opacity="0.2" />
+  <text x="996" y="654" fill="#A0A0A0" font-family="monospace" font-size="11">#09271D</text>
+  <rect x="1138" y="546" width="120" height="84" rx="6" fill="#D4AF37" />
+  <text x="1138" y="654" fill="#D4AF37" font-family="monospace" font-size="11">#D4AF37</text>
+
+  <text x="854" y="698" fill="#68686D" font-family="monospace" font-size="11" letter-spacing="2">
+    REPLACE WITH EXPORTED FIGMA SCREENS
+  </text>
+
+  <defs>
+    <radialGradient id="dineGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 450) rotate(90) scale(410 640)">
+      <stop stop-color="#123B2A" stop-opacity="0.6" />
+      <stop offset="0.65" stop-color="#09271D" stop-opacity="0.25" />
+      <stop offset="1" stop-color="#050505" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+</svg>

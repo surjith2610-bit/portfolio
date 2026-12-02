@@ -1,0 +1,28 @@
+:root {
+  /* Color Palette — Dark Luxury */
+  --bg-pure: #050505;
+  --bg-elevated: #0b0b0c;
+  --bg-surface: #111113;
+  --text-primary: #f5f5f3;
+  --text-secondary: #a0a0a0;
+  --text-muted: #68686d;
+  --accent-silver: #d4d4d8;
+  --accent-warm: #e4ded4;
+  --border-hairline: rgba(255, 255, 255, 0.11);
+  --border-strong: rgba(255, 255, 255, 0.24);
+
+  /* Typography */
+  --font-display: 'Syne', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1380px;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --section-gap: clamp(5.5rem, 11vw, 10rem);
+
+  /* Easing */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+}
